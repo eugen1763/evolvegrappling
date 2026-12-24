@@ -24,10 +24,10 @@
 	>
 		<span>Affiliation</span>
 		<img
-			src="/affiliates/bjj-globetrotters.svg"
+			src="/affiliates/bjj-globetrotters.webp"
 			alt="BJJ Globetrotters"
 			width="200"
-			height="44"
+			height="93"
 			loading="lazy"
 		/>
 	</a>
@@ -85,8 +85,7 @@
 	}
 	.affil img {
 		width: 200px;
-		padding: 8px 12px;
-		background: var(--paper);
+		height: auto;
 	}
 	@media (min-width: 900px) {
 		.foot-main {
