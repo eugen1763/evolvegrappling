@@ -1983,8 +1983,7 @@ mark.todo {
 }
 .affil img {
 	width: 200px;
-	padding: 8px 12px;
-	background: var(--paper);
+	height: auto;
 }
 
 /* ---------- sticky button ---------- */
