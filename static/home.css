@@ -419,6 +419,11 @@ a {
 	letter-spacing: 0.005em;
 	text-wrap: balance;
 }
+.band-sub {
+	margin-top: 8px;
+	font-weight: 600;
+	text-wrap: balance;
+}
 .band-actions {
 	display: flex;
 	flex-wrap: wrap;
